@@ -1,0 +1,71 @@
+{
+  "item": {
+    "id": "979818627392",
+    "restype": "watchface",
+    "name": "多数据图文自定义",
+    "description": "灵感来自机械仪表。四枚小表盘和四段弧线围着指针排开，八处数据都可以自己选。黑、白两种盘面，换个心情也换个搭配。",
+    "preview": [
+      "media/motion.webp",
+      "media/1-P62.png",
+      "media/2-P62.png",
+      "media/3-P65.png",
+      "media/4-P67.png",
+      "media/5-Q66.png",
+      "media/6-P62.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.10",
+      "file_name": "downloads/xmrw5.bin",
+      "versionCode": 65546
+    },
+    "xmrw6": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmrw6.bin",
+      "versionCode": 65538
+    },
+    "xmws5": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65538
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmb10p.bin",
+      "versionCode": 65538
+    },
+    "xmb10": {
+      "version": "1.0.7",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65543
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65538
+    },
+    "xmb10nfc": {
+      "version": "1.0.7",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65543
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65538
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
